@@ -1,0 +1,6 @@
+# Python cache
+__pycache__/
+
+# Crawled data
+bmw_scraper/data/
+data/
